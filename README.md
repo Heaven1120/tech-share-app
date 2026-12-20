@@ -75,13 +75,16 @@ json-serverを利用して、記事の取得・作成・更新・削除を実装
 ## 6. スクリーンショット
 
 ### トップページ
-（ここにトップページのスクリーンショットを掲載）
+<img width="951" height="1068" alt="image" src="https://github.com/user-attachments/assets/0152da6c-bf6a-44c7-bfc5-d889632f2e03" />
+
 
 ### 記事詳細ページ
-（ここに記事詳細ページのスクリーンショットを掲載）
+<img width="956" height="1069" alt="image" src="https://github.com/user-attachments/assets/65243531-83c8-462a-9b0f-8199f0095465" />
+
 
 ### 記事作成・編集ページ
-（ここに記事作成・編集画面のスクリーンショットを掲載）
+<img width="950" height="1071" alt="image" src="https://github.com/user-attachments/assets/330edfa3-6064-4b44-96cb-fbe2a20c8267" />
+
 
 ## 7. ローカルでの起動方法
 
