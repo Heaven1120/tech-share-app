@@ -1,0 +1,19 @@
+{
+  "articles": [
+    {
+      "id": "2",
+      "title": "JavaScriptの基礎",
+      "content": "JavaScriptはWeb開発で広く使われるプログラミング言語です。",
+      "author": "山田花子",
+      "createdAt": "2026-01-02"
+    },
+    {
+      "title": "saiusa",
+      "content": "sasasasasasasasasasasaasa",
+      "author": "田中太郎",
+      "createdAt": "2026-12-19",
+      "id": "XpezJt645j8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
