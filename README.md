@@ -1,3 +1,4 @@
+
 # TechShare
 
 ## 1. アプリケーション概要
@@ -60,62 +61,62 @@ https://tech-share-app-olzu.onrender.com/articles
 
 json-serverを利用して、記事の取得・作成・更新・削除を実装しました。
 
-
 フロントエンドをVercel、バックエンドをRenderにそれぞれデプロイし、環境変数を利用してAPIの接続先を管理しました。
 
 ## 6. スクリーンショット
 
 ### トップページ
-<img width="951" height="1068" alt="image" src="https://github.com/user-attachments/assets/0152da6c-bf6a-44c7-bfc5-d889632f2e03" />
 
+![トップページ](<img width="951" height="1068" alt="Screenshot 2026-12-20 233540" src="https://github.com/user-attachments/assets/f1d08381-770c-45fa-bcfa-899c79ab789f" />
+)
 
 ### 記事詳細ページ
-<img width="956" height="1069" alt="image" src="https://github.com/user-attachments/assets/65243531-83c8-462a-9b0f-8199f0095465" />
 
+![記事詳細ページ](<img width="956" height="1069" alt="Screenshot 2026-12-20 233854" src="https://github.com/user-attachments/assets/1fdff440-ccd2-49a5-9dbb-2e6f78528234" />
+)
 
 ### 記事作成・編集ページ
-<img width="950" height="1071" alt="image" src="https://github.com/user-attachments/assets/330edfa3-6064-4b44-96cb-fbe2a20c8267" />
 
+![記事作成・編集ページ](<img width="950" height="1071" alt="Screenshot 2026-12-20 234255" src="https://github.com/user-attachments/assets/aac723ba-f349-4e58-88ad-dcac807674f5" />
+)
 
 ## 7. ローカルでの起動方法
 
 ### ① リポジトリをクローン
 
-bash
+```bash
 git clone https://github.com/Heaven1120/tech-share-app.git
-
+```
 
 ### ② プロジェクトフォルダへ移動
 
-bash
+```bash
 cd tech-share-app
-
+```
 
 ### ③ パッケージをインストール
 
-bash
+```bash
 npm install
-
+```
 
 ### ④ バックエンドを起動
 
-bash
+```bash
 npm run server
-
+```
 
 ### ⑤ フロントエンドを起動
 
 別のターミナルを開いて、以下を実行します。
 
-bash
+```bash
 npm run dev
-
+```
 
 ブラウザで以下にアクセスします。
 
-text
 http://localhost:5173
-
 
 ## 8. 今後の改善予定
 
