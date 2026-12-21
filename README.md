@@ -67,18 +67,18 @@ json-serverを利用して、記事の取得・作成・更新・削除を実装
 
 ### トップページ
 
-![トップページ](<img width="951" height="1068" alt="Screenshot 2026-12-20 233540" src="https://github.com/user-attachments/assets/f1d08381-770c-45fa-bcfa-899c79ab789f" />
-)
+<img width="951" height="1068" alt="Screenshot 2026-12-20 233540" src="https://github.com/user-attachments/assets/f1d08381-770c-45fa-bcfa-899c79ab789f" />
+
 
 ### 記事詳細ページ
 
-![記事詳細ページ](<img width="956" height="1069" alt="Screenshot 2026-12-20 233854" src="https://github.com/user-attachments/assets/1fdff440-ccd2-49a5-9dbb-2e6f78528234" />
-)
+<img width="956" height="1069" alt="Screenshot 2026-12-20 233854" src="https://github.com/user-attachments/assets/1fdff440-ccd2-49a5-9dbb-2e6f78528234" />
+
 
 ### 記事作成・編集ページ
 
-![記事作成・編集ページ](<img width="950" height="1071" alt="Screenshot 2026-12-20 234255" src="https://github.com/user-attachments/assets/aac723ba-f349-4e58-88ad-dcac807674f5" />
-)
+<img width="950" height="1071" alt="Screenshot 2026-12-20 234255" src="https://github.com/user-attachments/assets/aac723ba-f349-4e58-88ad-dcac807674f5" />
+
 
 ## 7. ローカルでの起動方法
 
